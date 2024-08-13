@@ -31,4 +31,12 @@ Achtung: Der Kernel muss je nach System unterschiedlich ausgewählt werden! In d
 ***
 #### Fehler erkennen und verstehen
 ![grafik](https://github.com/user-attachments/assets/4597ca43-252b-4e82-8f1d-8b2b808e2798) <br>
-Programme können immer wieder Fehler erzeugen. In Python sehen die Fehlermeldungen wie folgt aus: Als erstes wird der Fehler genannt (_ZerroDivisionError_, also Teilen durch 0). Danach folgt ein sogenannter Traceback, der chronologisch alle Schritte aufzeigt, die zum Fehler führen. 
+Programme können immer wieder Fehler erzeugen. In Python sehen die Fehlermeldungen wie folgt aus: Als erstes wird der Fehler genannt (_ZerroDivisionError_, also Teilen durch 0). Danach folgt ein sogenannter Traceback, der chronologisch alle Schritte aufzeigt, die zum Fehler führen.
+
+Der häufigste Fehler sind fehlende Module. Hier am Beispiel des Moduls `idontexist`:
+![grafik](https://github.com/user-attachments/assets/b6d49ffa-8300-4240-aa9b-dbff9ce403a3) <br>
+* VisualStudio erkennt bereits das fehlende Modul und unterstreicht den Befehl orange
+* Beim Ausführen der Zelle kommt es zum Fehler ModuleNotFoundError
+In der Regel gibt es zwei Gründe dafür
+* Im Programm ist tatsächlich ein Fehler
+* Der aktuelle Kernel hat das entsprechende Modul nicht installiert --> Prüfen, ob wirklich der richtige Kernel ausgewählt wurde
