@@ -1,4 +1,4 @@
-<img src="https://wissenschafftraum.uni-mainz.de/wp-content/uploads/2021/08/BIOZENTRUM-Kopf-quadrat_2.jp" height="200"/>
+<img src="https://wissenschafftraum.uni-mainz.de/wp-content/uploads/2021/08/BIOZENTRUM-Kopf-quadrat_2.jpg" height="200"/>
 
 Welcome to the AG Heine GitHub Repository. Here you find multiple scripts to ease the work in the lab.
 
