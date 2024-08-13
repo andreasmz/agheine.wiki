@@ -4,6 +4,8 @@
 </p>
 
 Tutorials for general use:
-* [Einführung in Jupyter Notebooks](Einführung-in-Jupyter-Notebooks) (🇩🇪)
+* [Einführung in Jupyter Notebooks](Einführung-in-Jupyter-Notebooks) (🇩🇪): Erklärung und Hintergründ zu den verwendeten Notebooks
+* [Kurzanleitung Jupyter Notebooks](Kurzanleitung-Jupyter-Notebooks) (🇩🇪): Die wichtigsten Infos um Notebooks auszuführen
 
 Tutorials for notebooks:
+* Swift-Data-Analysis (🇩🇪)
