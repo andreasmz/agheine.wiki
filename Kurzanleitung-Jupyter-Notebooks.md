@@ -1,3 +1,6 @@
+Eine Kurzanleitung zur Bedienung von Jupyter Notebooks. Hier werden nur die Schritte erklärt. Ich empfehle als kurze Einführung die Seite [Einführung in Jupyter Notebooks](https://github.com/andreasmz/agheine/wiki/Einf%C3%BChrung-in-Jupyter-Notebooks)
+
+
 ### Einführung in Visual Studio Code
 Achtung: Diese Anleitung bezieht sich auf <br>
 ![grafik](https://github.com/user-attachments/assets/6675a236-627c-4d8c-9276-ccf599c0c9b8) <br>
@@ -22,5 +25,10 @@ alle bisherigen Outputs zurückzusetzen. Um nun eine Zelle auszuführen, befinde
 
 ***
 #### Kernel auswählen
-![grafik](https://github.com/user-attachments/assets/11e1ba49-87d8-47aa-bb49-c1b976690be7)
-Vor der ersten Ausführung fragt Visual Studio Code, welcher Kernel verwendet werden soll. Ein Kernel ist die Recheneinheit, die den Code im Notebook ausführt. Er ist für das Ausführen von Befehlen und das Bereitstellen der Ergebnisse zuständig. Wenn Code ausgeführt wird, wird dieser an den Kernel gesendet, der ihn interpretiert und das Ergebnis zurückgibt. Jeder Kernel ist auf eine bestimmte Programmiersprache ausgelegt, z.B. Python. Der Kernel behält auch den Zustand des Notebooks bei, d.h., er speichert Variablen und Daten, die während der Sitzung erstellt werden, bis das Notebook geschlossen oder der Kernel zurückgesetzt wird.
+![grafik](https://github.com/user-attachments/assets/11e1ba49-87d8-47aa-bb49-c1b976690be7) <br>
+Achtung: Der Kernel muss je nach System unterschiedlich ausgewählt werden! In der Regel wird als Kernel _base_ verwendet.
+
+***
+#### Fehler erkennen und verstehen
+![grafik](https://github.com/user-attachments/assets/4597ca43-252b-4e82-8f1d-8b2b808e2798) <br>
+Programme können immer wieder Fehler erzeugen. In Python sehen die Fehlermeldungen wie folgt aus: Als erstes wird der Fehler genannt (_ZerroDivisionError_, also Teilen durch 0). Danach folgt ein sogenannter Traceback, der chronologisch alle Schritte aufzeigt, die zum Fehler führen. 
